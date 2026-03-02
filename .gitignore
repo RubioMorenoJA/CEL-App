@@ -1,0 +1,10 @@
+# Secrest
+.env
+
+# Python
+__pycache__/
+.pytest_cache
+
+# Editor
+.vscode/
+opencode.json
